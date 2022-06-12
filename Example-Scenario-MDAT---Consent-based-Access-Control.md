@@ -42,7 +42,7 @@ Encounter.period.end|Fall.Versorgungsstellenkontakt.Enddatum
 _Diagnosen spielen eine sehr wichtige Rolle in vielen unterschiedlichen Fragestellungen, Therapieentscheidungen und Geschäftsprozessen des deutschen Gesundheitswesens - und somit auch in den Anwendungsszenarien (Use Cases) der Medizininformatik-Initiative ([MII](https://www.medizininformatik-initiative.de/))._
 
 ### Zeitliche Zuordnung Fall - Diagnose
-Der zeitliche Zusammenhang zwischen Fall und Diagnose wird unter ["Beschreibung des Modul Diagnose"](https://simplifier.net/guide/MedizininformatikInitiative-ModulDiagnosen-ImplementationGuide/IGMIIKDSModulDiagnose/BeschreibungModul.guide.md?version=current) des Moduls Diagnose im [IG des Moduls Diagnose](https://simplifier.net/guide/MedizininformatikInitiative-ModulDiagnosen-ImplementationGuide/IGMIIKDSModulDiagnose?version=current) ausführlich beschrieben. 
+Der zeitliche Zusammenhang zwischen Fall und Diagnose wird unter ["Beschreibung des Modul Diagnose"](https://simplifier.net/guide/MedizininformatikInitiative-ModulDiagnosen-ImplementationGuide/IGMIIKDSModulDiagnose/BeschreibungModul.guide.md?version=current)  im [IG des Moduls Diagnose](https://simplifier.net/guide/MedizininformatikInitiative-ModulDiagnosen-ImplementationGuide/IGMIIKDSModulDiagnose?version=current) ausführlich beschrieben. 
 
 In unserem Beispiel greifen wir allerdings auf die direkte Verknüpfung zwischen Fall und Diagnose über das Datenelement **Encounter.diagnosis** zurück. Dies macht das Beispiel einfacher und weniger umfangreich. 
 
