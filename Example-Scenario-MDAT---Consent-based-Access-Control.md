@@ -60,9 +60,29 @@ FHIR Element | logischer Datensatz
 -------- | --------
 DiagnosticReport.effective[x]|Laborbefund.Laboruntersuchung.Untersuchungszeitpunkt
 
-## Fragestellungen
-**ToDo:** Wissenschaftlich Fragestellung und Suchanfragen formulieren
+# Fragestellungen
 
+Beispiel: UC-CORD - Seltene-Erkrankung – Mukoviszidose [„Cystische Fibrose (CF)“]
+Klassifikation nach ICD-10 und ORPHA
+
+ICD10:
+* E84.8	Zystische Fibrose mit sonstigen Manifestationen
+* E84.9	Zystische Fibrose, nicht näher bezeichnet
+
+--> E84.0, E84.1, E84.8, E84.9 -> Suche nach E.84.x
+
+ORPHA:
+* 586
+
+## Fragestellung:
+Zur Fallzahlenermittlung soll eine Auswertung anhand der ICD 10 Codes E84.x in Kombination mit E70.0 und E37.0 durchgeführt werden.
+Selektionskriterien:
+* Geburten + E84.x Kombination? (Fall: E70.0 + Z37.0/O09.3)
+> * E84.x	Zystische Fibrose (CF, Mukoviszidose)
+> * E70.0	Klassische Phenylketonurie
+> * Z37.0	Lebendgeborener Einling
+
+## Abfragen
 Gib mir alle Diagnosen und Labore zu allen Patienten/Patientinnen, die aus dem Zeitraum 2020 – 2022, die einen bestimmten ICD10-Code aufweisen im entsprechenden Zeitraum.
 1.	Abfrage nach BC im Zeitraum (alle Patienten mit BC im Zeitraum)
 2.	Abfrage nach Diagnose im Zeitraum (alle Patienten mit BC und spezifischer Diagnose im Zeitraum. Achtung: relevante Fälle haben Encounter.period.end  >=  Consent.provision.provision.period.start )
