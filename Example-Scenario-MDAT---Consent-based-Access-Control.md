@@ -1,6 +1,6 @@
 # Annahmen
 
-* wir gehen von einem Patienten aus, der 7 Begegnungen (stationär und/oder ambulant) hat: Fall 0 - 6
+* wir gehen von einem Patienten aus, der 7 Besuche/Aufenthalte (stationär und/oder ambulant) hat: Fall 0 - 6
   * in Fall 0: ...
   * in Fall 1: Der Patient wird behandelt und entscheidet sich während der Untersuchung, die umfassende Einwilligung (BC) der MII zu unterzeichnen. Die BC erlaubt die Bereitstellung der medizinischen Daten (MDAT) des Patienten, die ab dem Zeitpunkt der Unterschrift (einschließlich der MDAT der gesamten Untersuchung) innerhalb eines Zeitraums von 5 Jahren gesammelt werden (gelber Kasten). Dieser 5-Jahres-Zeitrahmen MDAT ist für die wissenschaftliche Nutzung für 30 Jahre seit der Unterschrift zugelassen (orangefarbener Kasten)).
   * Fall 2 and 3 befinden sich in der "gelben Box" (5-Jahres-Zeitrahmen) -> 30 Jahre lang für die wissenschaftliche Nutzung zugelassen
