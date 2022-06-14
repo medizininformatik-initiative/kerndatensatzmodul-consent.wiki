@@ -1,16 +1,15 @@
 # Annahmen
-ToDo: übersetzen
 
-* we assume a patient which has 7 encounters (inpatient and/or outpatient): Fall 0 - 6
-  * in Fall 0 ...
-  * in Fall 1 the patient is treated and during the encounter he/she decides to sign the MII Broad Consent (BC; The BC allows to provide the medical data (MDAT) of the patient, which are collected from the datetime of the signature (incl. MDAT of the complete encounter) in between a 5 year timeframe (yellow box). This 5-year-timeframe MDAT is allowed for scientific use for 30 years since signature (orange box).)
-  * Fall 2 and 3 are in "the yellow box" (5-year-timeframe) -> allowed for scientific use for 30 years
-  * Fall 4: only MDAT before the end of the 5-year-timeframe are allowed
-  * Fall 5 and 6 are not allowed 
-* we assume there are researchers which are interested in doing research (feasibility analysis, statistical analysis, etc.) and want to access the MDAT on different datetimes (Q1-3)
-  * Q1: can use MDAT from Fall 1 and 2, but not from Fall 0 (no use allowed at all)
-  * Q2: can use MDAT from Fall 1-3 and partial from Fall 4, but not from Fall 0 or Fall 5
-  * Q3: no MDAT for this patient is allowed for scientific use
+* wir gehen von einem Patienten aus, der 7 Begegnungen (stationär und/oder ambulant) hat: Fall 0 - 6
+  * in Fall 0: ...
+  * in Fall 1: Der Patient wird behandelt und entscheidet sich während der Untersuchung, die umfassende Einwilligung (BC) der MII zu unterzeichnen. Die BC erlaubt die Bereitstellung der medizinischen Daten (MDAT) des Patienten, die ab dem Zeitpunkt der Unterschrift (einschließlich der MDAT der gesamten Untersuchung) innerhalb eines Zeitraums von 5 Jahren gesammelt werden (gelber Kasten). Dieser 5-Jahres-Zeitrahmen MDAT ist für die wissenschaftliche Nutzung für 30 Jahre seit der Unterschrift zugelassen (orangefarbener Kasten)).
+  * Fall 2 and 3 befinden sich in der "gelben Box" (5-Jahres-Zeitrahmen) -> 30 Jahre lang für die wissenschaftliche Nutzung zugelassen
+  * Fall 4: nur MDAT vor Ablauf des 5-Jahres-Zeitraums sind erlaubt
+  * Fall 5 and 6 sind nicht mehr erlaubt 
+* Wir gehen davon aus, dass es Forscher gibt, die an den Daten zur Durchführung von Forschungsarbeiten interessiert sind (Durchführbarkeitsanalyse, statistische Analyse usw.) und zu verschiedenen Zeitpunkten auf die MDAT zugreifen möchten (Q1-3).
+  * Q1: kann MDAT aus Fall 1 und 2 verwenden, aber nicht aus Fall 0 (überhaupt keine Verwendung erlaubt)
+  * Q2: können MDAT von Fall 1-3 und teilweise von Fall 4 verwenden, aber nicht von Fall 0 oder Fall 5
+  * Q3: kein MDAT von diesem Patienten zur wissenschaftlichen Verwendung zugelassen
 
 ![Example Scenario](https://user-images.githubusercontent.com/11329281/172357971-9abc4b14-0ceb-486a-adfe-cc08a84bae3a.png)
 
