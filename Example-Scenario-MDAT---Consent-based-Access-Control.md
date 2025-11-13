@@ -13,6 +13,8 @@
 
 ![Example Scenario](https://user-images.githubusercontent.com/11329281/172357971-9abc4b14-0ceb-486a-adfe-cc08a84bae3a.png)
 
+Es gibt eine [ähnliche Darstellung von J. Mang](https://confluence.imi.med.fau.de/spaces/MIIC/pages/197798769/Skizze+zur+G%C3%BCltigkeit+des+Broad+Consents) (FAU Confluence).
+
 # Zusammenhang Einwilligung, Fall, Diagnose, Labor
 ## [Fall](https://simplifier.net/medizininformatikinitiative-modulfall)
 _Der Begriff "Fall" gruppiert im Sprachgebrauch verschiedene Konzepte, die in FHIR durch unterschiedliche Ressourcen repräsentiert werden:_
